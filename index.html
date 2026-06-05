@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BRIDGE OF CHANGE INITIATIVE | Kasese Application Portal</title>
+    <!-- Tailwind CSS for modern, beautiful styling without external CSS files -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-stone-50 font-sans text-gray-800 antialiased">
+
+    <!-- Top Contact Bar -->
+    <div class="bg-teal-900 text-teal-100 text-xs md:text-sm py-2 px-4 text-center font-medium border-b border-teal-800">
+        📞 Questions? Contact Us Directly: <a href="tel:+256775980853" class="underline hover:text-white font-bold ml-1">+256 775 980 853</a>
+    </div>
+
+    <!-- Header Section -->
+    <header class="bg-gradient-to-r from-teal-700 via-emerald-700 to-teal-800 text-white py-14 px-4 shadow-md text-center relative">
+        <div class="max-w-3xl mx-auto">
+            <span class="bg-emerald-900/50 text-emerald-200 text-xs font-bold tracking-widest uppercase px-3 py-1 rounded-full border border-emerald-500/30">
+                Youth-Led Agriculture Impact
+            </span>
+            <h1 class="text-3xl md:text-5xl font-extrabold mt-4 tracking-tight">BRIDGE OF CHANGE INITIATIVE</h1>
+            <p class="text-emerald-100 mt-3 text-lg md:text-xl font-medium max-w-xl mx-auto">
+                Empowering Youth through Poultry & Piggery Projects in Kasese
+            </p>
+            
+            <!-- Leadership Badges -->
+            <div class="mt-6 flex flex-wrap justify-center gap-3 text-xs md:text-sm">
+                <span class="bg-white/10 backdrop-blur-sm px-4 py-2 rounded-xl border border-white/10">
+                    <strong>Chairperson:</strong> Isingoma Landus
+                </span>
+                <span class="bg-white/10 backdrop-blur-sm px-4 py-2 rounded-xl border border-white/10">
+                    <strong>Coordinator:</strong> Mumbere Lodrick
+                </span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="max-w-3xl mx-auto my-10 px-4">
+        
+        <!-- Project Context Card -->
+        <div class="bg-white rounded-2xl p-6 md:p-8 shadow-sm border border-stone-200 mb-8 grid grid-cols-1 md:grid-cols-3 gap-6 items-center">
+            <div class="md:col-span-2">
+                <h2 class="text-xl font-bold text-teal-800 mb-2">Transforming Agribusiness in Kasese</h2>
+                <p class="text-gray-600 text-sm leading-relaxed">
+                    Designed entirely by the youth, our specialized poultry and piggery projects aim to drive economic independence, sustainable food security, and modern vocational skills throughout the Kasese region. Apply below to join our ecosystem.
+                </p>
+            </div>
+            <div class="bg-emerald-50 p-4 rounded-xl border border-emerald-100 text-center space-y-1">
+                <span class="text-2xl block">🐓🐖</span>
+                <span class="text-xs font-bold uppercase tracking-wider text-emerald-800 block">Project Scope</span>
+                <span class="text-sm font-semibold text-gray-700">Poultry & Piggery</span>
+            </div>
+        </div>
+
+        <!-- Registration Form Start -->
+        <form id="portalForm" class="space-y-8">
+            
+            <!-- SECTION 1 -->
+            <div class="bg-white rounded-2xl p-6 md:p-8 shadow-sm border border-stone-200">
+                <div class="flex items-center space-x-3 mb-6 border-b border-gray-100 pb-3">
+                    <span class="text-2xl">📇</span>
+                    <h3 class="text-xl font-bold text-gray-900">1. Personal & Contact Information</h3>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                    <div class="md:col-span-2">
+                        <label class="block text-sm font-semibold text-gray-700 mb-1">Full Name *</label>
+                        <input type="text" id="fullName" required class="w-full rounded-xl border border-gray-300 px-4 py-2.5 focus:border-teal-500 focus:ring-2 focus:ring-teal-200 transition outline-none">
+                    </div>
+                    
+                    <div>
+                        <label class="block text-sm font-semibold text-gray-700 mb-1">Date of Birth *</label>
+                        <input type="date" id="dob" required class="w-full rounded-xl border border-gray-300 px-4 py-2.5 focus:border-teal-500 focus:ring-2 focus:ring-teal-200 transition outline-none">
+                    </div>
+                    
+                    <div>
+                        <label class="block text-sm font-semibold text-gray-700 mb-1">Gender *</label>
+                        <select id="gender" required class="w-full rounded-xl border border-gray-300 px-4 py-2.5 bg-white focus:border-teal-500 focus:ring-2 focus:ring-teal-200 transition outline-none">
+                            <option value="">Select Gender</option>
+                            <option value="Female">Female</option>
+                            <option value="Male">Male</option>
+                            <option value="Prefer not to say">Prefer not to say</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-semibold text-gray-700 mb-1">Email Address</label>
+                        <input type="email" id="email" placeholder="name@example.com" class="w-full rounded-xl border border-gray-300 px-4 py-2.5 focus:border-teal-500 focus:ring-2 focus:ring-teal-200 transition outline-none">
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-semibold text-gray-700 mb-1">Phone Number (WhatsApp) *</label>
+                        <input type="tel" id="phone" required placeholder="e.g., +256 775 980 853" class="w-full rounded-xl border border-gray-300 px-4 py-2.5 focus:border-teal-500 focus:ring-2 focus:ring-teal-200 transition outline-none">
+                    </div>
+
+                    <div class="md:col-span-2">
+                        <label class="block text-sm font-semibold text-gray-700 mb-1">Sub-County / Village in Kasese *</label>
+                        <input type="text" id="location" required placeholder="e.g., Central Division, Maliba, Muhokya" class="w-full rounded-xl border border-gray-300 px-4 py-2.5 focus:border-teal-500 focus:ring-2 focus:ring-teal-200 transition outline-none">
+                    </div>
+                </div>
+            </div>
+
+            <!-- SECTION 2 -->
+            <div class="bg-white rounded-2xl p-6 md:p-8 shadow-sm border border-stone-200">
+                <div class="flex items-center space-x-3 mb-6 border-b border-gray-100 pb-3">
+                    <span class="text-2xl">🌱</span>
+                    <h3 class="text-xl font-bold text-gray-900">2. Project Track Preference</h3>
+                </div>
+
+                <div class="space-y-5">
+                    <div>
+                        <label class="block text-sm font-semibold text-gray-700 mb-2">Which agricultural track are you applying for? *</label>
+                        <select id="projectTrack" required class="w-full rounded-xl border border-gray-300 px-4 py-2.5 bg-white focus:border-teal-500 focus:ring-2 focus:ring-teal-200 transition outline-none">
+                            <option value="">Select Project Track</option>
+                            <option value="Poultry Production">Poultry Production (Layers/Broilers)</option>
+                            <option value="Piggery Husbandry">Piggery Husbandry & Breeding</option>
+                            <option value="Both Tracks">Integrated Mixed Track (Both Poultry & Piggery)</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-semibold text-gray-700 mb-2">Current Farming Experience Level *</label>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-sm">
+                            <label class="flex items-center space-x-3 p-3 rounded-xl border border-gray-200 hover:bg-stone-50 cursor-pointer"><input type="radio" name="experience" value="Beginner" required class="text-teal-600 focus:ring-teal-500"> <span>Beginner (No past experience)</span></label>
+                            <label class="flex items-center space-x-3 p-3 rounded-xl border border-gray-200 hover:bg-stone-50 cursor-pointer"><input type="radio" name="experience" value="Intermediate" class="text-teal-600 focus:ring-teal-500"> <span>Intermediate (Small home setup)</span></label>
+                            <label class="flex items-center space-x-3 p-3 rounded-xl border border-gray-200 hover:bg-stone-50 cursor-pointer"><input type="radio" name="experience" value="Commercial" class="text-teal-600 focus:ring-teal-500"> <span>Commercial Scale</span></label>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-semibold text-gray-700 mb-1">Briefly describe why you want to join this project:</label>
+                        <textarea id="motivation" rows="3" placeholder="Tell us how this project will help you or your community area in Kasese..." class="w-full rounded-xl border border-gray-300 px-4 py-2.5 focus:border-teal-500 focus:ring-2 focus:ring-teal-200 transition outline-none"></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SECTION 3 -->
+            <div class="bg-white rounded-2xl p-6 md:p-8 shadow-sm border border-stone-200 text-sm space-y-4">
+                <div class="bg-stone-50 p-4 rounded-xl text-gray-600 border border-stone-100">
+                    <strong class="text-gray-900 block mb-1">🔒 Core Verification & Privacy:</strong>
+                    Data captured here is parsed directly through the project administration team supervised by Coordinator Mumbere Lodrick and Chairperson Isingoma Landus.
+                </div>
+
+                <label class="flex items-start space-x-3"><input type="checkbox" required class="mt-1 rounded text-teal-600 focus:ring-teal-500"> <span>I confirm that I am a resident/operating within Kasese and the data provided is correct. *</span></label>
+            </div>
+
+            <!-- Submit Button -->
+            <div class="text-center">
+                <button type="submit" class="w-full sm:w-auto px-10 py-4 bg-gradient-to-r from-teal-600 to-emerald-600 text-white font-bold rounded-xl shadow-md hover:from-teal-700 hover:to-emerald-700 transition transform active:scale-95">
+                    Submit Project Application
+                </button>
+            </div>
+        </form>
+
+        <!-- --- EDITABLE ADMIN SUBMISSION LIST PORTAL --- -->
+        <hr class="my-14 border-stone-300">
+
+        <div class="bg-stone-900 text-white rounded-2xl p-6 md:p-8 shadow-xl border border-stone-800">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between border-b border-stone-800 pb-4 mb-6 gap-2">
+                <div>
+                    <h3 class="text-xl font-bold text-emerald-400">📋 Internal Project Ledger</h3>
+                    <p class="text-xs text-stone-400 mt-1">Review, manage, and edit incoming applicant rows locally below.</p>
+                </div>
+                <span class="bg-emerald-950 text-emerald-400 border border-emerald-800/60 px-3 py-1 text-xs font-mono rounded-md self-start sm:self-auto">
+                    Role: Administrator View
+                </span>
+            </div>
+
+            <div class="overflow-x-auto">
+                <table class="w-full text-left text-sm whitespace-nowrap">
+                    <thead>
+                        <tr class="border-b border-stone-800 text-stone-400 text-xs uppercase tracking-wider">
+                            <th class="py-3 px-2">Applicant Name</th>
+                            <th class="py-3 px-2">Track Preference</th>
+                            <th class="py-3 px-2">Location (Kasese)</th>
+                            <th class="py-3 px-2 text-center">Status Label (Click to Edit)</th>
+                        </tr>
+                    </thead>
+                    <tbody id="adminTableBody" class="divide-y divide-stone-800 text-stone-300">
+                        <!-- Default placeholder row -->
+                        <tr id="placeholderRow">
+                            <td colspan="4" class="py-8 text-center text-stone-500 italic">No applications processed yet. Fill out the application form above to test the interactive admin tracking system live.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer Area -->
+    <footer class="bg-stone-100 border-t border-stone-200 py-10 px-4 text-center text-sm text-gray-500 space-y-2">
+        <p class="font-semibold text-gray-700">BRIDGE OF CHANGE INITIATIVE</p>
+        <p>Poultry & Piggery Community Operations &mdash; Kasese, Uganda</p>
+        <p class="text-xs pt-2">Contact Operations Line: <a href="tel:+256775980853" class="text-teal-600 font-bold hover:underline">+256 775 980 853</a></p>
+        <p class="text-[11px] text-gray-400 mt-4">&copy; 2026 All Rights Reserved.</p>
+    </footer>
+
+    <!-- Interactive Portal Logic Script -->
+    <script>
+        const form = document.getElementById('portalForm');
+        const tableBody = document.getElementById('adminTableBody');
+        const placeholderRow = document.getElementById('placeholderRow');
+
+        form.addEventListener('submit', function(e) {
+            e.preventDefault(); // Stop page refreshing
+
+            // Extract Values from Portal Inputs
+            const name = document.getElementById('fullName').value;
+            const track = document.getElementById('projectTrack').value;
+            const loc = document.getElementById('location').value;
+
+            // Remove empty placeholder row upon first data drop
+            if(placeholderRow) {
+                placeholderRow.remove();
+            }
+
+            // Create New Editable Table Row
+            const tr = document.createElement('tr');
+            tr.className = "hover:bg-stone-800/40 transition group";
+
+            tr.innerHTML = `
+                <td class="py-4 px-2 font-medium text-white">${name}</td>
+                <td class="py-4 px-2 text-stone-400">${track}</td>
+                <td class="py-4 px-2">${loc}</td>
+                <td class="py-4 px-2 text-center">
+                    <select class="bg-stone-800 border border-stone-700 text-xs font-semibold rounded-lg px-2.5 py-1.5 focus:outline-none focus:ring-1 focus:ring-emerald-500 cursor-pointer text-emerald-400">
+                        <option value="Pending" selected>⏳ Pending Review</option>
+                        <option value="Approved">✅ Shortlisted / Approved</option>
+                        <option value="Contacted">📞 Contacted via Call</option>
+                        <option value="Deferred">❌ Deferred</option>
+                    </select>
+                </td>
+            `;
+
+            // Append row to system log layout
+            tableBody.appendChild(tr);
+
+            // Clean up inputs & notify user
+            form.reset();
+            alert("Application submitted successfully to the internal registry! Scroll down to the bottom black ledger section to view and edit its active status.");
+        });
+    </script>
+
+</body>
+</html>
